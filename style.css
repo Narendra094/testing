@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html body {
+    height: 100vh;
+    width: 100vw;
+    background-color: #0d2424;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    height: 50px;
+    width: 50px;
+    /* background-color: rebeccapurple; */
+    border-top: 2px solid #fff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    animation: lodder 1s linear infinite normal;
+    /* transform: rotate(0deg); */
+
+}
+
+@keyframes lodder {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.box .inside-div {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+
+    background-color: red;
+}
